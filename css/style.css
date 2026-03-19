@@ -491,7 +491,3 @@ input[type="email"] {
   font-size: 14px;
 }
 
-.footer__links {
-  display: flex;
-  gap: 14px;
-}
